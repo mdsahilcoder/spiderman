@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0c0c0d">
+<meta name="description" content="Md Sahil — Class 10 student, student developer and aspiring web developer.">
+<title>Md Sahil — Student Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.intro-loader{display:none!important}body{overflow:auto!important}</style></noscript>
+</head>
+<body>
+
+<!-- MD Sahil cinematic intro: animated profile cards + 0–100 counter -->
+<div class="intro-loader" id="introLoader" aria-label="Loading Md Sahil portfolio">
+  <div class="loader-orbit" aria-hidden="true"></div>
+  <article class="loader-card c1"><small>THE PERSON <span style="float:right">01</span></small><div class="symbol">✳</div><b>Md Sahil</b><p>The person behind the pixels.</p></article>
+  <article class="loader-card c2"><small>THE CRAFT <span style="float:right">02</span></small><div class="symbol">&lt;/&gt;</div><b>Student Developer</b><p>Learning, building and creating for the web.</p></article>
+  <article class="loader-card c3"><small>THE JOURNEY <span style="float:right">03</span></small><div class="symbol">⌘</div><b>Always Curious</b><p>Growing one project at a time.</p></article>
+  <article class="loader-card c4"><small>THE APPROACH <span style="float:right">04</span></small><div class="symbol">✦</div><b>Great ideas. Real effort.</b><p>Turning imagination into something useful.</p></article>
+  <article class="loader-card c5"><small>BASED IN <span style="float:right">05</span></small><div class="symbol">↗</div><b>Delhi, India</b><p>Ideas can travel anywhere.</p></article>
+  <article class="loader-card c6"><small>THE WORK <span style="float:right">06</span></small><div class="symbol">[ ]</div><b>Thoughtfully Built</b><p>From the first idea to the final detail.</p></article>
+  <div class="loader-inner">
+    <p class="loader-kicker">A FEW THINGS ABOUT ME</p>
+    <div class="loader-reading"><strong id="loaderPercent">0%</strong></div>
+    <p class="loader-subtitle">Making the web<br><span>a little more human.</span></p>
+    <div class="loader-track"><span id="loaderBar"></span></div>
+  </div>
+  <span class="loader-corner">MD SAHIL · FRIENDLY NEIGHBORHOOD DEVELOPER</span>
+</div>
+
+<!-- Full-screen web-shoot transition -->
+<div class="web-transition" id="webTransition" aria-hidden="true">
+  <div class="page-turn-sheet"></div>
+  <svg viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice">
+    <g class="transition-web">
+      <path d="M500 350L0 0M500 350L250 0M500 350L500 0M500 350L750 0M500 350L1000 0M500 350L1000 230M500 350L1000 470M500 350L1000 700M500 350L750 700M500 350L500 700M500 350L250 700M500 350L0 700M500 350L0 470M500 350L0 230"/>
+      <path d="M380 350Q440 220 500 220Q560 220 620 350Q560 480 500 480Q440 480 380 350Z"/>
+      <path d="M280 350Q380 120 500 120Q620 120 720 350Q620 580 500 580Q380 580 280 350Z"/>
+      <path d="M160 350Q300 30 500 30Q700 30 840 350Q700 670 500 670Q300 670 160 350Z"/>
+    </g>
+  </svg>
+  <span class="transition-label">THWIP!</span>
+</div>
+<div class="strand" id="strand" aria-hidden="true"></div>
+
+<header class="site-header" id="header">
+  <a class="brand" href="#home" aria-label="Md Sahil home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c9 0 15 7 15 17 0 11-6 17-15 17S5 31 5 20C5 10 11 3 20 3Z" fill="#e3170a"/><path d="M20 3v34M5 20h30M9 9l22 22M31 9 9 31" stroke="#0c0c0d" stroke-width="1" opacity=".55"/><path d="M9 18c4-4 8-2 10 3-4 3-8 2-10-3ZM31 18c-4-4-8-2-10 3 4 3 8 2 10-3Z" fill="#fff" stroke="#0c0c0d" stroke-width="1.2"/></svg>
+    <span class="brand-name"><span class="brand-md">Md</span> <span class="brand-sahil">Sahil</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main navigation" aria-hidden="true">
+    <div class="menu-top">
+      <div class="menu-kicker"><span></span>NAVIGATION</div>
+      <div class="menu-note">Explore my portfolio</div>
+      <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">CLOSE <span>×</span></button>
+    </div>
+    <div class="menu-links">
+      <a href="#home" class="active"><span class="menu-number">01</span><span class="menu-link-name">Home</span><span class="menu-arrow">↗</span></a>
+      <a href="#about"><span class="menu-number">02</span><span class="menu-link-name">About</span><span class="menu-arrow">↗</span></a>
+      <a href="#signature"><span class="menu-number">03</span><span class="menu-link-name">Signature</span><span class="menu-arrow">↗</span></a>
+      <a href="#skills"><span class="menu-number">04</span><span class="menu-link-name">Skills</span><span class="menu-arrow">↗</span></a>
+      <a href="#projects"><span class="menu-number">05</span><span class="menu-link-name">Projects</span><span class="menu-arrow">↗</span></a>
+      <a href="#journey"><span class="menu-number">06</span><span class="menu-link-name">My Journey</span><span class="menu-arrow">↗</span></a>
+      <a href="#contact"><span class="menu-number">07</span><span class="menu-link-name">Contact</span><span class="menu-arrow">↗</span></a>
+    </div>
+    <div class="menu-bottom">
+      <div class="menu-bottom-label">ELSEWHERE</div>
+      <div class="menu-socials">
+        <a href="https://github.com/mdsahilcoder" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a href="mailto:mdsahil7860md@gmail.com">Email <span>↗</span></a>
+      </div>
+      <p>Let's stay connected.</p>
+    </div>
+  </nav>
+  <a class="header-cta" href="mailto:mdsahil7860md@gmail.com">LET'S TALK ↗</a>
+  <button class="menu-toggle" id="menuBtn" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><span class="menu-word">MENU</span><span class="menu-plus" aria-hidden="true">+</span></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <svg class="hero-web" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M900 400 L0 0 M900 400 L300 0 M900 400 L700 0 M900 400 L1200 0 M900 400 L1200 300 M900 400 L1200 700 M900 400 L900 800 M900 400 L500 800 M900 400 L0 600 M900 400 L0 300"/>
+      <path d="M800 400 Q850 340 900 330 Q960 340 1000 400 Q960 470 900 480 Q850 470 800 400Z"/>
+      <path d="M680 400 Q760 270 900 250 Q1040 270 1120 400 Q1040 540 900 560 Q760 540 680 400Z"/>
+      <path d="M520 400 Q640 190 900 160 Q1160 190 1280 400 Q1160 620 900 650 Q640 620 520 400Z"/>
+      <path d="M340 400 Q500 110 900 70 Q1300 110 1460 400 Q1300 700 900 740 Q500 700 340 400Z"/>
+    </svg>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="hero-tag"><i></i>STUDENT DEVELOPER / 2026</p>
+        <h1 aria-label="MD Sahil">
+          <span class="row"><span>M</span><span>D</span></span>
+          <span class="row"><span>SAHIL</span></span>
+        </h1>
+        <p class="hero-role">CLASS 10 STUDENT ✳ ASPIRING DEVELOPER</p>
+        <p class="hero-typed" id="typed" aria-live="off"></p>
+        <p class="hero-intro">Building my digital world, one line of code at a time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#projects">EXPLORE MY WORK <span>↗</span></a>
+          <a class="btn btn-line" href="#contact">LET'S TALK <span>↗</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="4">0</strong><span>CORE SKILLS</span></div>
+          <div><strong data-count="4">0</strong><span>PROJECTS</span></div>
+          <div><strong>∞</strong><span>IDEAS TO BUILD</span></div>
+        </div>
+      </div>
+
+      <div class="art">
+        <div class="art-card" id="tilt">
+          <svg viewBox="0 0 400 480" role="img" aria-label="Illustration of a red web-patterned hero mask with white eyes">
+            <defs>
+              <radialGradient id="g" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#ff4a3a"/><stop offset=".55" stop-color="#e3170a"/><stop offset="1" stop-color="#8a0c04"/></radialGradient>
+              <clipPath id="head"><path id="headPath" d="M200 28C300 28 352 112 352 232 352 352 290 448 200 456 110 448 48 352 48 232 48 112 100 28 200 28Z"/></clipPath>
+              <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <path d="M200 28C300 28 352 112 352 232 352 352 290 448 200 456 110 448 48 352 48 232 48 112 100 28 200 28Z" fill="url(#g)"/>
+            <g clip-path="url(#head)" class="web-bg">
+              <path d="M200 240V0M200 240V480M200 240H0M200 240H400M200 240L40 40M200 240L360 40M200 240L40 440M200 240L360 440M200 240L100 0M200 240L300 0M200 240L100 480M200 240L300 480"/>
+              <path d="M150 240Q175 200 200 195Q225 200 250 240Q225 280 200 285Q175 280 150 240Z"/>
+              <path d="M110 240Q150 160 200 150Q250 160 290 240Q250 320 200 330Q150 320 110 240Z"/>
+              <path d="M70 240Q120 110 200 100Q280 110 330 240Q280 370 200 380Q120 370 70 240Z"/>
+              <path d="M20 240Q80 60 200 50Q320 60 380 240Q320 420 200 430Q80 420 20 240Z"/>
+            </g>
+            <path d="M200 28C300 28 352 112 352 232 352 352 290 448 200 456 110 448 48 352 48 232 48 112 100 28 200 28Z" fill="url(#shine)"/>
+            <path d="M200 28C300 28 352 112 352 232 352 352 290 448 200 456 110 448 48 352 48 232 48 112 100 28 200 28Z" fill="none" stroke="#0c0c0d" stroke-width="5"/>
+            <g class="eye"><path d="M76 212C122 168 176 180 190 252 140 290 92 268 76 212Z" fill="#fff" stroke="#0c0c0d" stroke-width="7" stroke-linejoin="round"/></g>
+            <g class="eye"><path d="M324 212C278 168 224 180 210 252 260 290 308 268 324 212Z" fill="#fff" stroke="#0c0c0d" stroke-width="7" stroke-linejoin="round"/></g>
+          </svg>
+        </div>
+        <p class="art-note top">FRIENDLY NEIGHBORHOOD<br>CODE ENTHUSIAST</p>
+        <p class="art-note bot">WITH GREAT CODE<br>COMES GREAT CREATION.</p>
+      </div>
+    </div>
+    <div class="hero-foot"><span>SCROLL TO EXPLORE</span><i class="sl"></i><span>DELHI, INDIA</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-top"><span>01 / WHO I AM</span><span>THE PERSON BEHIND THE PIXELS</span></div>
+      <div class="about-grid">
+        <h2 class="rv">MORE<br><em>ABOUT</em><br>ME<span class="dot">.</span></h2>
+        <div class="about-text rv">
+          <p class="lead">Curious mind. Creative thinking.<br><span>Code-driven ideas.</span></p>
+          <p>Hey! I'm Md Sahil, a Class 10 student passionate about web development, programming and technology. I enjoy creating websites, exploring new ideas and improving my coding skills every day.</p>
+          <p>I believe every great project starts with curiosity. I'm learning by building, experimenting and turning small ideas into something real — one step at a time.</p>
+
+          <div class="about-signature rv" id="signature" aria-label="Md Sahil signature">
+            <svg viewBox="0 0 250 76" role="img" aria-label="Md Sahil handwritten signature">
+              <text x="5" y="55">Md Sahil</text>
+              <path d="M8 66Q82 72 151 64T236 61" fill="none" stroke="#d92738" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <small>MD SAHIL · SIGNATURE</small>
+          </div>
+
+          <a class="link" href="mailto:mdsahil7860md@gmail.com">GET TO KNOW ME ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-label="Technologies"><div><span>HTML</span><b>✳</b><span>CSS</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>PYTHON</span><b>✳</b><span>WEB DESIGN</span><b>✳</b><span>RESPONSIVE DESIGN</span><b>✳</b><span>HTML</span><b>✳</b><span>CSS</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>PYTHON</span><b>✳</b><span>WEB DESIGN</span><b>✳</b><span>RESPONSIVE DESIGN</span><b>✳</b></div></div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="sec sec-red" id="skills">
+    <div class="wrap">
+      <div class="sec-top"><span>02 / WHAT I USE</span><span>MY TOOLKIT</span></div>
+      <div class="skills-head"><h2 class="rv">SKILLS<span class="dot">.</span></h2><p class="rv">The tools I use to bring ideas to life on screen.</p></div>
+      <article class="skill rv"><span class="skill-n">01</span><span class="skill-name">HTML</span><span class="skill-d">STRUCTURE &amp; SEMANTICS</span><span class="skill-s">〈/〉</span></article>
+      <article class="skill rv"><span class="skill-n">02</span><span class="skill-name">CSS</span><span class="skill-d">LAYOUT &amp; VISUAL DESIGN</span><span class="skill-s">✳</span></article>
+      <article class="skill rv"><span class="skill-n">03</span><span class="skill-name">JavaScript</span><span class="skill-d">INTERACTION &amp; LOGIC</span><span class="skill-s">JS</span></article>
+      <article class="skill rv"><span class="skill-n">04</span><span class="skill-name">Python</span><span class="skill-d">PROGRAMMING &amp; PROBLEM SOLVING</span><span class="skill-s">⌘</span></article>
+      <p class="skills-foot">LEARNING NEVER STOPS ✳</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="sec" id="projects">
+    <div class="wrap">
+      <div class="sec-top"><span>03 / SELECTED WORK</span><span>FROM MY GITHUB</span></div>
+      <h2 class="rv">MY<br><em>PROJECTS</em><span class="dot">.</span></h2>
+      <div class="proj-grid">
+        <a class="card rv" href="https://github.com/mdsahilcoder/python-basics" target="_blank" rel="noopener" aria-label="Python Basics on GitHub">
+          <div class="card-vis vis-py"><div class="term"><div class="term-bar"><i></i><i></i><i></i></div><code><em>&gt;&gt;&gt;</em> print(<b>"hello world"</b>)</code><code class="out">hello world<u></u></code></div><span class="stamp">PY / 01</span></div>
+          <div class="card-meta"><span>01 — PYTHON</span><span>BASICS</span></div>
+          <h3>Python Basics</h3>
+          <p>Practice files and examples: basic scripts and nested-loop exercises.</p>
+          <div class="tags"><span>PYTHON</span><span>FUNDAMENTALS</span></div>
+          <div class="card-foot"><span>VIEW REPO</span><i class="go">↗</i></div>
+        </a>
+        <a class="card rv" href="https://github.com/mdsahilcoder/game.py" target="_blank" rel="noopener" aria-label="Python Mini Games on GitHub">
+          <div class="card-vis vis-game"><div class="shapes"><i></i><i></i><i></i><i></i></div><span class="stamp">PY / 02</span></div>
+          <div class="card-meta"><span>02 — PYTHON</span><span>GAMES</span></div>
+          <h3>Python Mini Games</h3>
+          <p>Small game experiments: Snake, Flappy Bird, Brick Breaker and Tic-Tac-Toe.</p>
+          <div class="tags"><span>PYTHON</span><span>GAME LOGIC</span></div>
+          <div class="card-foot"><span>VIEW REPO</span><i class="go">↗</i></div>
+        </a>
+        <a class="card rv" href="https://github.com/mdsahilcoder" target="_blank" rel="noopener" aria-label="HTML and CSS Practice on GitHub">
+          <div class="card-vis vis-web"><div class="browser-art"><span></span><span></span><span></span><div class="skel"><b>&lt;WEB DESIGN /&gt;</b><i></i><i></i></div></div><span class="stamp">WEB / 03</span></div>
+          <div class="card-meta"><span>03 — WEB DESIGN</span><span>LAYOUT</span></div>
+          <h3>HTML &amp; CSS Practice</h3>
+          <p>Clean sections, responsive layouts and visual details.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>RESPONSIVE</span></div>
+          <div class="card-foot"><span>VIEW PROFILE</span><i class="go">↗</i></div>
+        </a>
+        <a class="card rv" href="https://github.com/mdsahilcoder" target="_blank" rel="noopener" aria-label="JavaScript Experiments on GitHub">
+          <div class="card-vis vis-js"><div class="js-art"><b>JS</b><span>{ interaction(); }</span></div><span class="stamp">JS / 04</span></div>
+          <div class="card-meta"><span>04 — JAVASCRIPT</span><span>LOGIC</span></div>
+          <h3>JavaScript Experiments</h3>
+          <p>Small experiments with interaction, logic and dynamic websites.</p>
+          <div class="tags"><span>JAVASCRIPT</span><span>LOGIC</span></div>
+          <div class="card-foot"><span>VIEW PROFILE</span><i class="go">↗</i></div>
+        </a>
+      </div>
+      <div class="gh rv"><a class="btn btn-line" href="https://github.com/mdsahilcoder" target="_blank" rel="noopener">VIEW GITHUB PROFILE <span>↗</span></a><p class="foot-note">PROJECTS SHOWN ARE PUBLIC REPOSITORIES ON MY GITHUB PROFILE.</p></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="sec sec-red" id="journey">
+    <div class="wrap">
+      <div class="sec-top"><span>04 / THE PROCESS</span><span>STILL IN THE MAKING</span></div>
+      <div class="journey-grid">
+        <h2 class="rv">MY CODING<br><em>JOURNEY</em><span class="dot">.</span></h2>
+        <div class="timeline" id="timeline">
+          <span class="timeline-fill" id="tfill"></span>
+          <article class="t-item rv"><span class="t-dot"></span><span class="t-label">01 — THE START</span><h3>The Curiosity</h3><p>It started with a simple question: how do websites and apps actually work? That curiosity became the spark.</p></article>
+          <article class="t-item rv"><span class="t-dot"></span><span class="t-label">02 — WEB FOUNDATIONS</span><h3>Learning the Basics</h3><p>Exploring HTML and CSS to understand how web pages are structured, styled and made responsive.</p></article>
+          <article class="t-item rv"><span class="t-dot"></span><span class="t-label">03 — CODE &amp; LOGIC</span><h3>Thinking in Logic</h3><p>Learning JavaScript and Python, practicing problem-solving and experimenting with small programs and games.</p></article>
+          <article class="t-item rv"><span class="t-dot"></span><span class="t-label">04 — IN PROGRESS</span><h3>What's Next?</h3><p>Building more projects, improving my design skills and discovering new things in technology every day.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <div class="sec-top"><span>05 / SAY HELLO</span><span>OPEN TO IDEAS &amp; COLLABORATION</span></div>
+      <p class="kicker rv">HAVE AN IDEA? LET'S MAKE IT REAL.</p>
+      <h2 class="rv">LET'S<br><em>CONNECT</em><span class="dot">.</span></h2>
+      <div class="contact-bottom rv">
+        <div><span class="c-label">DROP ME A MESSAGE</span><a class="email" href="mailto:mdsahil7860md@gmail.com">mdsahil7860md@gmail.com ↗</a><a class="contact-github" href="https://github.com/mdsahilcoder" target="_blank" rel="noopener">github.com/mdsahilcoder ↗</a></div>
+        <div class="c-links"><a class="btn btn-dark" style="background:var(--red)" href="mailto:mdsahil7860md@gmail.com">EMAIL ME <span>↗</span></a><a class="btn btn-line" href="https://github.com/mdsahilcoder" target="_blank" rel="noopener">GITHUB PROFILE <span>↗</span></a></div>
+      </div>
+      <footer class="footer"><span>DESIGNED &amp; BUILT WITH CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a><span>© 2026 MD SAHIL</span></footer>
+    </div>
+  </section>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
